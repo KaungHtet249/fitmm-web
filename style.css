@@ -2,17 +2,17 @@
   --bg: #ffffff;
   --text: #1f2937;
   --muted: #6b7280;
-  --brand: #0b2f61;
+  --brand: #0f766e;
   --border: #e5e7eb;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #071d40;
+    --bg: #0b2f2c;
     --text: #e5e7eb;
     --muted: #9ca3af;
-    --brand: #93c5fd;
-    --border: #1e3a66;
+    --brand: #5eead4;
+    --border: #1f4d49;
   }
 }
 
